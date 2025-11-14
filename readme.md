@@ -1,4 +1,4 @@
-# SAP Security Help Desk & Provisioning Simulator
+# SAP Security Help Desk & Provisioning Simulator - WIP
 
 MedCare Supplies Inc. uses this simulator to model SAP S/4HANA security operations end to end: user provisioning, help desk ticketing, segregation-of-duties (SoD) analysis, and audit storytelling. The dataset underpins training labs and analytical scripts in `src/` that compute metrics, generate audit packs, and flag risky access combinations.
 
