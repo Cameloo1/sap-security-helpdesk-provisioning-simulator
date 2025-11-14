@@ -1,0 +1,13 @@
+rule_id,conflict_name,role_set_1,role_set_2,risk_level,description
+SOD_AP_01,AP Invoice Entry vs Payment Approval,R_AP_CLERK,R_AP_MANAGER,Critical,"Same user could post vendor invoices and release payments without oversight."
+SOD_AR_01,AR Billing vs Cash Application,R_AR_CLERK,R_AR_MANAGER,High,"Combining billing and cash application allows both invoice creation and settlement adjustments."
+SOD_MM_01,PO Creation vs Goods Receipt,R_MM_BUYER,R_MM_GR_CLERK,High,"User could issue purchase orders and confirm receipt/invoice verification, masking improper purchases."
+SOD_SD_01,Sales Order Entry vs Pricing Control,R_SD_CLERK,R_SD_MANAGER,High,"Sales user could originate orders and override pricing or discounts, increasing revenue recognition risk."
+SOD_HR_01,HR Master Data vs Payroll Execution,R_HR_ADMIN,R_HR_PAYROLL,Critical,"Same user could change employee records and process payroll, enabling fraudulent payouts."
+SOD_GL_01,GL Posting vs AP Payment Approval,R_GL_ACCOUNTANT,R_AP_MANAGER,Medium,"Combining GL journal posting with AP payment release weakens financial controls."
+SOD_GL_02,GL Posting vs AR Write-Off Approval,R_GL_ACCOUNTANT,R_AR_MANAGER,Medium,"User could adjust GL entries and approve AR write-offs, reducing visibility into revenue adjustments."
+SOD_IT_01,Basis Administration vs Security Design,R_BASIS_ADMIN,R_SEC_ADMIN,Critical,"Allows a single technical user to manage system administration and security configuration with no segregation."
+SOD_FF_01,Business Role vs Firefighter,*,R_FIREFIGHTER,Critical,"Business users holding firefighter access gain broad emergency capabilities without adequate segregation."
+SOD_FI_01,AP vs AR Manager Approvals,R_AP_MANAGER,R_AR_MANAGER,High,"Consolidates vendor payment and customer receipt approvals, limiting dual control across finance processes."
+SOD_MM_02,Buyer vs Warehouse Execution,R_MM_BUYER,R_WM_CLERK,High,"Same user could both initiate purchasing and control warehouse movements, increasing risk of inventory theft or loss concealment."
+SOD_GL_03,GL Posting vs Payroll Execution,R_GL_ACCOUNTANT,R_HR_PAYROLL,High,"User could manipulate GL postings and execute payroll runs, making it harder to detect fraudulent payroll activities."

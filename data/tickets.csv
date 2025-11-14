@@ -1,0 +1,126 @@
+ticket_id,request_type,module,user_id,priority,status,created_at,resolved_at,requester,short_description,sla_breached,reopened,approval_status,sod_flagged
+T0001,New Hire,Basis,U0053,Medium,Closed,2025-01-19,2025-01-19,basis_lead,Provision starter access for new IT analyst,No,No,Approved,No
+T0002,New Hire,MM,U0027,Low,Resolved,2025-03-12,2025-03-15,sourcing_lead,Provision starter access for new Warehouse analyst,No,No,Approved,No
+T0003,New Hire,MM,U0024,Low,Closed,2025-02-16,2025-02-20,sourcing_lead,Provision starter access for new Procurement analyst,No,No,Approved,No
+T0004,New Hire,HR,U0050,Medium,Resolved,2025-02-17,2025-02-17,hr_mgr,Create SAP account for new HR specialist,No,No,Approved,No
+T0005,New Hire,FI,U0009,Medium,New,2025-01-22,"",ap_mgr,New hire requires base roles for AR,No,No,Approved,No
+T0006,New Hire,Basis,U0055,Medium,Closed,2025-03-24,2025-03-25,basis_lead,Provision starter access for new IT analyst,No,No,Approved,No
+T0007,New Hire,HR,U0046,Medium,Pending Approval,2025-02-11,"",hr_business_partner,Onboard HR associate with starter roles,No,No,Pending,No
+T0008,New Hire,MM,U0027,Medium,Resolved,2025-02-25,2025-02-28,sourcing_lead,Create SAP account for new Procurement specialist creates dual-control risk,No,No,Rejected,Yes
+T0009,New Hire,FI,U0006,Medium,Closed,2025-01-10,2025-01-13,finance_controller,New hire requires base roles for AP creates dual-control risk,No,No,Approved,Yes
+T0010,New Hire,SD,U0029,Medium,Closed,2025-01-02,2025-01-04,sales_mgr,Provision starter access for new Sales analyst,No,No,Approved,No
+T0011,New Hire,MM,U0024,Medium,Closed,2025-03-10,2025-03-12,sourcing_lead,Provision starter access for new Procurement analyst,No,No,Approved,No
+T0012,New Hire,SD,U0028,Medium,Resolved,2025-01-12,2025-01-19,sales_mgr,Create SAP account for new Sales specialist,Yes,No,Approved,No
+T0013,New Hire,MM,U0027,High,Closed,2025-01-29,2025-01-29,sourcing_lead,Onboard Procurement associate with starter roles,No,No,Approved,No
+T0014,New Hire,FI,U0008,Low,Closed,2025-03-13,2025-03-14,ap_mgr,Provision starter access for new AP analyst,No,No,Approved,No
+T0015,New Hire,SD,U0036,Medium,Resolved,2025-01-29,2025-02-01,sales_mgr,Onboard Sales associate with starter roles creates dual-control risk,No,No,Approved,Yes
+T0016,New Hire,HR,U0049,High,Closed,2025-03-26,2025-03-26,hr_mgr,Onboard HR associate with starter roles creates dual-control risk,No,No,Approved,Yes
+T0017,New Hire,MM,U0021,Medium,Closed,2025-02-02,2025-02-02,sourcing_lead,Provision starter access for new Warehouse analyst,No,No,Approved,No
+T0018,New Hire,FI,U0008,Low,Closed,2025-01-29,2025-01-29,ap_mgr,Onboard AP associate with starter roles,No,No,Approved,No
+T0019,New Hire,HR,U0049,Medium,Resolved,2025-03-14,2025-03-17,hr_mgr,Create SAP account for new HR specialist creates dual-control risk,No,No,Approved,Yes
+T0020,New Hire,FI,U0002,Low,Closed,2025-03-10,2025-03-20,ap_mgr,Create SAP account for new AR specialist,Yes,No,Approved,No
+T0021,Role Add,MM,U0020,High,Resolved,2025-03-17,2025-03-17,sourcing_lead,Provide temporary Goods Receipt Clerk role for project,No,No,Approved,No
+T0022,Role Add,MM,U0025,Medium,Resolved,2025-03-01,2025-03-01,procurement_mgr,Expand Procurement access with MM Buyer privileges,No,No,Approved,No
+T0023,Role Add,SD,U0033,High,New,2025-02-18,"",regional_sales,Provide temporary Sales Order Entry role for project,No,No,Approved,No
+T0024,Role Add,FI,U0009,Medium,Closed,2025-03-13,2025-03-19,finance_controller,Grant additional AR Clerk access per manager request,Yes,No,Approved,No
+T0025,Role Add,SD,U0032,High,New,2025-01-13,"",regional_sales,Add Sales Order Entry role to support Sales duties,No,No,Pending,No
+T0026,Role Add,SD,U0035,Medium,Closed,2025-01-03,2025-01-12,sales_mgr,Add Sales Manager role to support Sales duties,Yes,No,Approved,No
+T0027,Role Add,MM,U0023,Medium,Pending Approval,2025-01-07,"",procurement_mgr,Grant additional MM Buyer access per manager request,No,No,Pending,No
+T0028,Role Add,Basis,U0055,High,Closed,2025-01-22,2025-01-22,basis_lead,Add Basis Admin role to support IT duties,No,No,Approved,No
+T0029,Role Add,HR,U0048,Medium,Resolved,2025-02-19,2025-02-22,hr_mgr,Grant additional Payroll access per manager request,No,No,Approved,No
+T0030,Role Add,MM,U0019,Medium,Closed,2025-02-06,2025-02-08,sourcing_lead,Expand Procurement access with Goods Receipt Clerk privileges creates dual-control risk,No,No,Approved,Yes
+T0031,Role Add,MM,U0019,Medium,Closed,2025-02-11,2025-02-11,sourcing_lead,Grant additional Goods Receipt Clerk access per manager request,No,Yes,Approved,No
+T0032,Role Add,Basis,U0058,Medium,Pending Approval,2025-02-13,"",it_security,Provide temporary Security Admin role for project,No,No,Pending,No
+T0033,Role Add,SD,U0032,Medium,Closed,2025-03-28,2025-03-29,regional_sales,Expand Sales access with Sales Order Entry privileges,No,No,Approved,No
+T0034,Role Add,Basis,U0060,Medium,Resolved,2025-03-08,2025-03-09,it_security,Provide temporary Security Admin role for project,No,No,Approved,No
+T0035,Role Add,MM,U0022,High,Closed,2025-01-07,2025-01-08,procurement_mgr,Expand Procurement access with Goods Receipt Clerk privileges,No,No,Approved,No
+T0036,Role Add,HR,U0049,Medium,Resolved,2025-01-02,2025-01-02,hr_business_partner,Grant additional HR Admin access per manager request,No,No,Approved,No
+T0037,Role Add,HR,U0050,Medium,New,2025-03-01,"",hr_business_partner,Provide temporary Payroll role for project,No,No,Approved,No
+T0038,Role Add,Basis,U0060,High,Resolved,2025-03-03,2025-03-03,basis_lead,Expand IT access with Basis Admin privileges creates dual-control risk,No,No,Approved,Yes
+T0039,Role Add,SD,U0033,High,Closed,2025-01-21,2025-01-21,sales_mgr,Add Sales Manager role to support Sales duties,No,No,Approved,No
+T0040,Role Add,HR,U0047,High,Closed,2025-03-17,2025-03-17,hr_business_partner,Expand HR access with HR Admin privileges,No,No,Approved,No
+T0041,Role Add,HR,U0050,Medium,Closed,2025-03-20,2025-03-23,hr_mgr,Provide temporary Payroll role for project,No,No,Approved,No
+T0042,Role Add,HR,U0052,Medium,Closed,2025-03-22,2025-03-25,hr_mgr,Add Payroll role to support HR duties,No,No,Approved,No
+T0043,Role Add,FI,U0013,Medium,Closed,2025-02-14,2025-02-17,ar_mgr,Expand AR access with AR Clerk privileges,No,No,Approved,No
+T0044,Role Add,Basis,U0058,Medium,Closed,2025-03-26,2025-03-30,it_security,Grant additional Basis Admin access per manager request,Yes,No,Approved,No
+T0045,Role Add,HR,U0050,High,Closed,2025-02-03,2025-02-03,hr_mgr,Grant additional Payroll access per manager request creates dual-control risk,No,No,Approved,Yes
+T0046,Role Add,HR,U0051,Medium,Resolved,2025-03-23,2025-03-25,hr_mgr,Add Payroll role to support HR duties,No,No,Approved,No
+T0047,Role Add,FI,U0001,High,New,2025-01-15,"",ar_mgr,Expand AR access with AP Manager privileges,No,No,Pending,No
+T0048,Role Add,SD,U0035,Medium,Resolved,2025-02-05,2025-02-06,sales_mgr,Provide temporary Sales Manager role for project,No,No,Approved,No
+T0049,Role Add,Basis,U0058,Low,Closed,2025-01-25,2025-01-26,basis_lead,Provide temporary Security Admin role for project,No,No,Approved,No
+T0050,Role Add,SD,U0036,High,Closed,2025-02-23,2025-02-23,regional_sales,Expand Sales access with Sales Manager privileges creates dual-control risk,No,No,Approved,Yes
+T0051,Role Add,MM,U0024,Medium,Closed,2025-02-25,2025-02-27,sourcing_lead,Expand Procurement access with Goods Receipt Clerk privileges,No,No,Approved,No
+T0052,Role Add,MM,U0020,Medium,Closed,2025-03-31,2025-04-01,procurement_mgr,Expand Procurement access with Goods Receipt Clerk privileges,No,No,Approved,No
+T0053,Role Add,Basis,U0054,High,Closed,2025-02-17,2025-02-19,it_security,Provide temporary Basis Admin role for project,Yes,No,Approved,No
+T0054,Role Add,MM,U0020,High,Resolved,2025-03-03,2025-03-04,procurement_mgr,Add Goods Receipt Clerk role to support Procurement duties,No,No,Approved,No
+T0055,Role Add,FI,U0016,Low,Resolved,2025-01-08,2025-01-18,ar_mgr,Add AP Manager role to support AR duties,Yes,No,Approved,No
+T0056,Role Add,Basis,U0059,Medium,Closed,2025-03-18,2025-03-20,it_security,Add Basis Admin role to support IT duties,No,No,Approved,No
+T0057,Role Add,FI,U0008,Medium,Closed,2025-01-02,2025-01-05,ar_mgr,Add AP Manager role to support AP duties,No,No,Approved,No
+T0058,Role Add,HR,U0051,Medium,Closed,2025-03-23,2025-03-24,hr_business_partner,Add HR Admin role to support HR duties,No,No,Approved,No
+T0059,Role Add,MM,U0019,Medium,Closed,2025-03-15,2025-03-18,procurement_mgr,Expand Procurement access with Goods Receipt Clerk privileges,No,No,Approved,No
+T0060,Role Add,Basis,U0060,Low,Closed,2025-02-26,2025-03-02,basis_lead,Add Basis Admin role to support IT duties,No,No,Approved,No
+T0061,Role Add,Basis,U0057,Medium,Resolved,2025-01-24,2025-01-27,basis_lead,Grant additional Security Admin access per manager request,No,No,Approved,No
+T0062,Role Add,FI,U0012,Medium,Closed,2025-01-15,2025-01-17,ar_mgr,Expand AR access with AR Clerk privileges,No,No,Approved,No
+T0063,Role Remove,Basis,U0060,Low,Closed,2025-01-16,2025-01-19,it_security,Cleanup excess Security Admin access following review,No,Yes,Approved,No
+T0064,Role Remove,Basis,U0060,Medium,Resolved,2025-01-28,2025-01-29,basis_lead,Cleanup excess Security Admin access following review,No,No,Approved,No
+T0065,Role Remove,Basis,U0055,Medium,Closed,2025-02-23,2025-02-27,basis_lead,Remove Basis Admin role after duties transition,Yes,No,Approved,No
+T0066,Role Remove,SD,U0034,Medium,Closed,2025-02-02,2025-02-03,sales_mgr,Cleanup excess Sales Order Entry access following review,No,No,Approved,No
+T0067,Role Remove,Basis,U0054,Medium,Resolved,2025-02-24,2025-02-26,it_security,Revoke Security Admin role per manager directive,No,No,Approved,No
+T0068,Role Remove,Basis,U0055,Medium,Closed,2025-02-13,2025-02-16,basis_lead,Revoke Basis Admin role per manager directive,No,No,Approved,No
+T0069,Role Remove,MM,U0022,High,Closed,2025-02-11,2025-02-12,sourcing_lead,Deprovision Goods Receipt Clerk access post audit finding,No,No,Approved,No
+T0070,Role Remove,MM,U0020,High,Closed,2025-03-10,2025-03-10,procurement_mgr,Cleanup excess MM Buyer access following review,No,No,Approved,No
+T0071,Role Remove,SD,U0034,Medium,Closed,2025-03-29,2025-03-30,regional_sales,Revoke Sales Manager role per manager directive,No,No,Approved,No
+T0072,Role Remove,FI,U0008,Medium,Closed,2025-01-31,2025-02-01,ar_mgr,Remove AP Clerk role after duties transition,No,No,Approved,No
+T0073,Role Remove,SD,U0028,Medium,Closed,2025-02-16,2025-02-17,sales_mgr,Cleanup excess Sales Order Entry access following review,No,No,Approved,No
+T0074,Role Remove,FI,U0008,Medium,Resolved,2025-01-31,2025-02-02,ar_mgr,Revoke AP Clerk role per manager directive,No,No,Approved,No
+T0075,Role Remove,HR,U0051,Medium,Closed,2025-02-15,2025-02-17,hr_business_partner,Revoke Payroll role per manager directive,No,No,Approved,No
+T0076,Role Remove,MM,U0026,Medium,Closed,2025-02-16,2025-02-18,procurement_mgr,Cleanup excess Goods Receipt Clerk access following review,No,Yes,Approved,No
+T0077,Role Remove,FI,U0010,Medium,Closed,2025-02-16,2025-02-17,finance_controller,Revoke AP Manager role per manager directive,No,No,Approved,No
+T0078,Transfer,FI,U0015,Low,Closed,2025-01-18,2025-01-26,ar_mgr,Update access for move from AR to Finance,Yes,No,Approved,No
+T0079,Transfer,SD,U0030,Medium,Closed,2025-03-04,2025-03-05,regional_sales,Transfer user into Warehouse and adjust roles,No,No,Rejected,Yes
+T0080,Transfer,MM,U0027,Medium,Resolved,2025-01-03,2025-01-03,sourcing_lead,Handle transfer to MM with new role set,No,No,Approved,No
+T0081,Transfer,SD,U0031,Medium,Resolved,2025-03-14,2025-03-15,sales_mgr,Handle transfer to Warehouse with new role set,No,No,Rejected,Yes
+T0082,Transfer,FI,U0016,Low,Closed,2025-03-11,2025-03-20,ar_mgr,Update access for move from AR to Finance,Yes,No,Approved,No
+T0083,Transfer,HR,U0048,Low,Closed,2025-02-27,2025-02-28,hr_business_partner,Handle transfer to Payroll with new role set,No,No,Approved,No
+T0084,Transfer,SD,U0034,Medium,Closed,2025-03-01,2025-03-02,sales_mgr,Transfer user into AP and adjust roles,No,No,Approved,No
+T0085,Transfer,MM,U0022,Low,Resolved,2025-01-28,2025-01-29,sourcing_lead,Transfer user into AP and adjust roles,No,No,Approved,No
+T0086,Transfer,MM,U0021,Low,Closed,2025-01-18,2025-01-19,procurement_mgr,Transfer user into MM and adjust roles,No,No,Rejected,Yes
+T0087,Transfer,HR,U0051,Low,Closed,2025-02-17,2025-02-17,hr_business_partner,Transfer user into Payroll and adjust roles,No,No,Approved,No
+T0088,Transfer,SD,U0028,Low,Closed,2025-02-22,2025-02-22,regional_sales,Transfer user into Warehouse and adjust roles,No,No,Approved,No
+T0089,Transfer,MM,U0021,Medium,Resolved,2025-03-13,2025-03-16,sourcing_lead,Realign access for reassignment into MM,No,No,Approved,No
+T0090,Transfer,MM,U0026,High,Closed,2025-03-01,2025-03-01,sourcing_lead,Handle transfer to MM with new role set,No,No,Approved,No
+T0091,Transfer,MM,U0020,Low,Closed,2025-02-26,2025-03-09,sourcing_lead,Transfer user into AP and adjust roles,Yes,No,Approved,No
+T0092,Transfer,SD,U0034,Medium,Resolved,2025-02-25,2025-02-25,regional_sales,Handle transfer to Warehouse with new role set,No,No,Approved,No
+T0093,Lock User,All,U0047,High,Closed,2025-03-14,2025-03-15,helpdesk,Suspend access per security alert,No,No,Approved,No
+T0094,Lock User,All,U0028,Medium,Resolved,2025-02-10,2025-02-12,helpdesk,Disable SAP login pending HR investigation,No,No,Approved,No
+T0095,Lock User,Basis,U0055,High,Closed,2025-01-13,2025-01-14,it_security,Suspend access per security alert,No,No,Approved,No
+T0096,Lock User,All,U0033,High,Resolved,2025-01-12,2025-01-12,helpdesk,Lock account due to termination notice,No,No,Approved,No
+T0097,Lock User,Basis,U0060,High,Closed,2025-01-29,2025-01-29,basis_lead,Suspend access per security alert,No,No,Approved,No
+T0098,Lock User,Basis,U0053,Medium,Closed,2025-01-09,2025-01-10,basis_lead,Disable SAP login pending HR investigation,No,No,Approved,No
+T0099,Lock User,Basis,U0054,Low,Resolved,2025-01-24,2025-02-03,it_security,Lock user for unpaid leave compliance,Yes,No,Approved,No
+T0100,Lock User,All,U0015,High,Closed,2025-03-16,2025-03-17,security_ops,Suspend access per security alert,No,No,Approved,No
+T0101,Lock User,All,U0026,High,Closed,2025-01-13,2025-01-14,helpdesk,Disable SAP login pending HR investigation,No,No,Approved,No
+T0102,Lock User,All,U0033,Medium,Resolved,2025-01-11,2025-01-11,helpdesk,Lock user for unpaid leave compliance,No,No,Approved,No
+T0103,Lock User,All,U0005,Medium,Closed,2025-01-21,2025-01-21,helpdesk,Suspend access per security alert,No,No,Approved,No
+T0104,Lock User,Basis,U0058,Medium,Closed,2025-02-27,2025-03-01,it_security,Lock user for unpaid leave compliance,No,No,Approved,No
+T0105,Lock User,Basis,U0053,Medium,Closed,2025-03-25,2025-03-25,basis_lead,Suspend access per security alert,No,No,Approved,No
+T0106,Lock User,All,U0060,High,Closed,2025-02-28,2025-03-01,security_ops,Lock account due to termination notice,No,No,Approved,No
+T0107,Lock User,All,U0026,High,Closed,2025-03-21,2025-03-25,security_ops,Suspend access per security alert,Yes,No,Approved,No
+T0108,Unlock User,All,U0029,Medium,Resolved,2025-02-20,2025-02-21,security_ops,Unlock account after password reset verification,No,No,Approved,No
+T0109,Unlock User,Basis,U0059,Medium,Resolved,2025-01-12,2025-01-15,basis_lead,Restore user access following HR confirmation,No,No,Approved,No
+T0110,Unlock User,Basis,U0053,Medium,Closed,2025-01-29,2025-02-01,it_security,Restore user access following HR confirmation,No,No,Approved,No
+T0111,Unlock User,Basis,U0053,High,Closed,2025-03-22,2025-03-23,basis_lead,Restore user access following HR confirmation,No,No,Approved,No
+T0112,Unlock User,All,U0046,Medium,Resolved,2025-02-01,2025-02-03,security_ops,Restore user access following HR confirmation,No,No,Approved,No
+T0113,Unlock User,Basis,U0058,High,Resolved,2025-02-27,2025-02-28,basis_lead,Re-enable account after security clearance,No,No,Approved,No
+T0114,Unlock User,All,U0028,Medium,Closed,2025-03-13,2025-03-14,helpdesk,Unlock SAP ID after ticket follow up,No,No,Approved,No
+T0115,Unlock User,Basis,U0055,High,Closed,2025-01-30,2025-01-31,it_security,Re-enable account after security clearance,No,No,Approved,No
+T0116,Unlock User,Basis,U0059,High,Closed,2025-01-05,2025-01-05,basis_lead,Unlock user after previous attempt failed validation,No,Yes,Approved,No
+T0117,Unlock User,Basis,U0060,Medium,Closed,2025-01-12,2025-01-17,it_security,Re-enable account after security clearance,Yes,No,Approved,No
+T0118,Firefighter Request,Basis,U0054,Low,Closed,2025-03-22,2025-03-22,basis_lead,Emergency firefighter access for month end close,No,No,Approved,No
+T0119,Firefighter Request,All,U0012,Medium,Closed,2025-03-28,2025-03-30,helpdesk,Emergency firefighter access for month end close for business user,No,No,Approved,Yes
+T0120,Firefighter Request,All,U0012,High,Closed,2025-03-27,2025-03-28,helpdesk,Emergency firefighter access for month end close,No,No,Approved,No
+T0121,Firefighter Request,Basis,U0060,High,Closed,2025-01-10,2025-01-11,basis_lead,Emergency firefighter access for month end close,No,No,Approved,No
+T0122,Firefighter Request,Basis,U0058,High,Closed,2025-03-12,2025-03-12,it_security,Enable firefighter access for weekend deployment,No,No,Approved,No
+T0123,Firefighter Request,Basis,U0057,Medium,Closed,2025-02-22,2025-02-25,basis_lead,Grant firefighter ID for urgent production fix,No,No,Approved,No
+T0124,Firefighter Request,All,U0057,High,Resolved,2025-01-12,2025-01-12,security_ops,Enable firefighter access for weekend deployment,No,No,Approved,No
+T0125,Firefighter Request,All,U0050,High,Closed,2025-02-27,2025-02-27,security_ops,Provide firefighter session for data correction,No,No,Approved,No

@@ -1,0 +1,18 @@
+role_id,role_name,module,description,criticality
+R_AP_CLERK,Z_FI_AP_CLERK,FI,AP invoice entry for vendor invoices and credit memos,High
+R_AP_MANAGER,Z_FI_AP_MANAGER,FI,AP approvals and payment runs,Critical
+R_AR_CLERK,Z_FI_AR_CLERK,FI,AR invoice entry for customer billing documents,High
+R_AR_MANAGER,Z_FI_AR_MANAGER,FI,AR approvals for cash application and write-offs,Critical
+R_GL_ACCOUNTANT,Z_FI_GL_ACCOUNTANT,FI,General ledger journal posting and period close support,High
+R_MM_BUYER,Z_MM_BUYER,MM,Purchase order creation and maintenance for approved suppliers,High
+R_MM_GR_CLERK,Z_MM_GR_CLERK,MM,Goods receipt posting and invoice verification support,High
+R_SD_CLERK,Z_SD_ORDER_ENTRY,SD,Sales order entry and maintenance for assigned territories,High
+R_SD_MANAGER,Z_SD_MANAGER,SD,Sales approvals including pricing overrides and escalations,Critical
+R_WM_CLERK,Z_WM_CLERK,WM,Warehouse picking packing and goods movement processing,Medium
+R_HR_ADMIN,Z_HR_ADMIN,HR,HR master data maintenance for hires transfers and terminations,High
+R_HR_PAYROLL,Z_HR_PAYROLL,HR,Payroll processing and execution for employee payroll runs,Critical
+R_BASIS_ADMIN,Z_BASIS_ADMIN,Basis,System and user administration for SAP technical operations,Critical
+R_SEC_ADMIN,Z_SEC_ADMIN,Basis,Role design authorization analysis and security configuration,Critical
+R_AUDITOR_READONLY,Z_AUDITOR_READONLY,All,Read-only reporting for audit and compliance review,Medium
+R_FIREFIGHTER,Z_FIRE_FIGHTER,All,Emergency firefighter access with broad cross-module capabilities,Critical
+
