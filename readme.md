@@ -1,8 +1,5 @@
-<<<<<<< HEAD
-# SAP Security Help Desk & Provisioning Simulator - WIP
-=======
-# SAP Security Help Desk & Provisioning Simulator (S/4HANA)
->>>>>>> 5d66d4a (Finalize SAP security helpdesk updates)
+# SAP Security Help Desk & Provisioning Simulator
+
 
 A simulated SAP Security help desk for user provisioning, role-based access control (RBAC), segregation of duties (SoD) checks, metrics, and audit evidence in a S/4HANA-style environment.
 
