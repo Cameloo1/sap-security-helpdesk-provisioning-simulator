@@ -90,7 +90,7 @@ Tickets follow a simple ITSM-style lifecycle:
 
 - `New` → `In Progress` → `Pending Approval` → `Pending Info` → `Resolved` → `Closed`.
 
-SAP Security analysts own triage and provisioning activities, business managers supply approvals and clarifications, and Basis/Security admins handle elevated or firefighter access.
+Security analysts own triage and provisioning activities, business managers supply approvals and clarifications, and Basis/Security admins handle elevated or firefighter access.
 
 ![Ticket lifecycle](docs/img/ticket_lifecycle.png)
 
@@ -192,14 +192,4 @@ This simulator is designed to align with typical SAP Security Analyst duties:
   Centralized in `docs/helpdesk_sop.md`, `docs/rbac_policy_summary.md`, `docs/provisioning_runbook.md`, and `docs/ticket_lifecycle.md`.
 
 ---
-
-## Future Extensions
-
-Potential next steps to evolve this simulator into a more complete platform:
-
-* Build a FastAPI + HTMX web UI to browse tickets, approvals, SoD flags, and metrics.
-* Replace CSV storage with a relational database such as PostgreSQL for multi-user simulations and richer queries.
-* Integrate with ITSM APIs (ServiceNow, Jira) to ingest real tickets or push simulated results.
-* Expand SoD rule libraries and align them with SAP GRC-style workflows and compensating control tracking.
-* Add automated test data generators to simulate different volumes, SLA patterns, and incident scenarios.
 
